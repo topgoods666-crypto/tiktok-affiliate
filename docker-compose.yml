@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  tiktok-shop-analysis:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+      - STREAMLIT_SERVER_FILE_WATCHER_TYPE=poll

@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npx --version)",
+      "Bash(npm view *)",
+      "Bash(npm run *)",
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(where python *)",
+      "Bash(py *)",
+      "Bash(curl -s http://localhost:8501)",
+      "Bash(STREAMLIT_EMAIL=\"\" py *)",
+      "Bash(streamlit run *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)",
+      "Bash(where git *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(mkdir -p ~/.streamlit)",
+      "Bash(cat)",
+      "Bash(pip list *)",
+      "Bash(git -C \"D:/ep/tiktok-ad-zero-cost-analyzer\" status)",
+      "Bash(git *)",
+      "Bash(chmod +x *)",
+      "Bash(bash *)",
+      "Bash(curl -I --proxy http://127.0.0.1:7890 https://github.com)"
+    ]
+  }
+}

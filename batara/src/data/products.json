@@ -1,0 +1,338 @@
+[
+  {
+    "id": "a8067d8e-1e6f-4cb2-adcf-6795642e5335",
+    "slug": "shadow-fall-tee",
+    "name": "Shadow Fall Tee",
+    "category": "T-Shirt",
+    "description": "Dark streetwear oversized t-shirt with falling shadow graphic",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "images": [
+      {
+        "url": "/images/products/1.jpg",
+        "alt": "Shadow Fall Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": true,
+    "order": 1,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "c5ed1da7-0d62-44b5-835f-04fe0e92fc98",
+    "slug": "shadow-fall-white",
+    "name": "Shadow Fall White",
+    "category": "T-Shirt",
+    "description": "Clean white oversized tee with shadow artwork",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "images": [
+      {
+        "url": "/images/products/2.jpg",
+        "alt": "Shadow Fall White",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": false,
+    "order": 2,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "04bf4d63-0af6-41cf-a196-2fd91ee08811",
+    "slug": "butterfly-gothic-tee",
+    "name": "Butterfly Gothic Tee",
+    "category": "T-Shirt",
+    "description": "Oversized black tee with gothic butterfly graphic",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "images": [
+      {
+        "url": "/images/products/3.jpg",
+        "alt": "Butterfly Gothic Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": true,
+    "order": 3,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "1ed1a048-b9a8-4640-bd20-9c6f1507b21a",
+    "slug": "butterfly-white-tee",
+    "name": "Butterfly White Tee",
+    "category": "T-Shirt",
+    "description": "Minimal white tee with butterfly street print",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "images": [
+      {
+        "url": "/images/products/4.jpg",
+        "alt": "Butterfly White Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": false,
+    "order": 4,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "03de88d4-56b2-4bac-a4c2-dab107b4cd17",
+    "slug": "urban-fade-tee",
+    "name": "Urban Fade Tee",
+    "category": "T-Shirt",
+    "description": "Washed oversized tee with vintage fade texture",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black",
+      "Grey"
+    ],
+    "images": [
+      {
+        "url": "/images/products/5.jpg",
+        "alt": "Urban Fade Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": false,
+    "order": 5,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "02a645c7-54fd-43ac-a2ed-1b2960fa968f",
+    "slug": "dark-minimal-tee",
+    "name": "Dark Minimal Tee",
+    "category": "T-Shirt",
+    "description": "Minimal black oversized t-shirt for daily wear",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "images": [
+      {
+        "url": "/images/products/6.jpg",
+        "alt": "Dark Minimal Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": false,
+    "order": 6,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "ed9e76bf-090e-4226-81be-f30002001bbe",
+    "slug": "street-core-tee",
+    "name": "Street Core Tee",
+    "category": "T-Shirt",
+    "description": "Streetwear oversized tee with bold graphic front",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "images": [
+      {
+        "url": "/images/products/7.jpg",
+        "alt": "Street Core Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": true,
+    "order": 7,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "fc40321e-217e-4269-9ae3-e8347ed553ed",
+    "slug": "mono-graphic-tee",
+    "name": "Mono Graphic Tee",
+    "category": "T-Shirt",
+    "description": "Black and white graphic oversized tee",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "images": [
+      {
+        "url": "/images/products/8.jpg",
+        "alt": "Mono Graphic Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": false,
+    "order": 8,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "97650e45-cd4f-4245-a780-a845abf93168",
+    "slug": "clean-fit-tee",
+    "name": "Clean Fit Tee",
+    "category": "T-Shirt",
+    "description": "Simple oversized t-shirt clean aesthetic",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "images": [
+      {
+        "url": "/images/products/9.jpg",
+        "alt": "Clean Fit Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": false,
+    "order": 9,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  },
+  {
+    "id": "e892f53f-8fe6-4fbc-9bb1-6211935b9765",
+    "slug": "street-icon-tee",
+    "name": "Street Icon Tee",
+    "category": "T-Shirt",
+    "description": "Trendy oversized tee for urban style",
+    "price": 79000,
+    "priceFormatted": "Rp 79.000",
+    "material": "Cotton",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "images": [
+      {
+        "url": "/images/products/10.jpg",
+        "alt": "Street Icon Tee",
+        "isPrimary": true,
+        "generatedByAI": false
+      }
+    ],
+    "featured": true,
+    "order": 10,
+    "status": "active",
+    "imageGenerated": true,
+    "createdAt": "2026-04-29T10:56:59.242Z",
+    "updatedAt": "2026-04-29T10:56:59.242Z"
+  }
+]
